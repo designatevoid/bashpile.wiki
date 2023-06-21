@@ -1,4 +1,4 @@
-# Windows Home Setup
+# Contributing with Windows Home and IntelliJ Ultimate
 
 This guide is for Intellij Ultimate, WSL 2.0 and Ubuntu.
 
