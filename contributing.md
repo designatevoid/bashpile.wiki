@@ -1,0 +1,12 @@
+# Setup for Contributing
+
+## Linux / Unix / OSX
+
+Standard setup, run `mvn clean verify` to build.
+
+## Windows with Windows Subsystem for Linux (WSL)
+
+See the wiki pages for [Windows Home](windows_home_intellij_ultimate) and [Windows Pro](windows_pro_intellij_community_edition).
+
+If you have neither Intellij Ultimate nor Windows Pro you can use these docs to help you figure out how to use the IDE
+of your choice and contribute your findings and docs with a pull request.
