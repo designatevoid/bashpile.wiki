@@ -1,8 +1,7 @@
 # Windows Pro Setup
 
 This guide covers working with Windows Pro, Intellij (Community only), WSL 2.0 and the default Ubuntu distro.  Debugging with this
-method has not been tested.  For full debug with WSL see the [WindowsHomeSetup](IntellijUltimate.md) docs if you're
-using Intellij Pro.
+method has not been tested.  For full debug with WSL see the [Windows Home with IntelliJ Ultimate](Windows-Home-with-IntelliJ-Ultimate) docs.
 
 With the Windows Pro setup we are going to have our development directory directly in the WSL file space.
 
