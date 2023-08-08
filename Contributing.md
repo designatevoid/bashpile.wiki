@@ -2,7 +2,8 @@
 
 ## Linux / Unix / OSX
 
-Standard setup, run `mvn clean verify` to build.
+Ensure 'bc' and 'shellcheck' are installed.
+Pull the code and from the base directory run `mvn clean verify` to build.
 
 ## Windows with Windows Subsystem for Linux (WSL)
 
