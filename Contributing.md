@@ -1,8 +1,8 @@
 # Setup for Contributing
 
-## Linux / Unix / OSX
+## All Platforms
 
-Ensure 'bc' and 'shellcheck' are installed.
+Ensure 'bc' and 'shellcheck' are installed and the base directory /bin path is executable (e.g. you may need to run `chmod -R 774 bin`).
 Pull the code and from the base directory run `mvn clean verify` to build.
 
 ## Windows with Windows Subsystem for Linux (WSL)
